@@ -114,13 +114,23 @@ h1, h2, h3, p { margin-top: 0; }
 .planet-type { color: #8fa0ba; font-size: 7px; }
 .planet-title-row .planet-number { color: var(--purple); }
 .planet-card h3 { margin: 8px 0 5px; font: 600 20px var(--font-display); }
-.planet-card-content > p { min-height: 62px; margin-bottom: 12px; color: #a5b0c5; font-size: 10px; line-height: 1.65; }
+.planet-card-content > p { min-height: 112px; margin-bottom: 12px; color: #a5b0c5; font-size: 10px; line-height: 1.65; }
 .planet-stat { display: flex; justify-content: space-between; gap: 5px; padding: 9px 0; border-top: 1px solid var(--line); color: #8894ab; font-size: 8px; }
 .planet-stat strong { color: #d9deeb; font-weight: 500; white-space: nowrap; }
 .text-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; color: #bdadff; font-size: 10px; font-weight: 600; }
 .text-link span { transition: transform .2s ease; }
 .text-link:hover span { transform: translate(2px, -2px); }
 .no-results { padding: 25px 0; color: var(--muted); font-size: 13px; }
+
+.space-notes { padding: 70px 0 74px; border-top: 1px solid var(--line); background: #0c1120; }
+.space-notes .section-heading { margin-bottom: 25px; }
+.space-notes-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
+.space-note { padding: 19px 17px; border: 1px solid var(--line); border-radius: 6px; background: linear-gradient(145deg, #141b2d, #101626); }
+.space-note-number { color: var(--cyan); font-size: 8px; font-weight: 700; letter-spacing: .14em; }
+.space-note h3 { margin: 11px 0 8px; font: 500 16px/1.35 var(--font-display); }
+.space-note p { margin: 0; color: #a5b0c5; font-size: 10px; line-height: 1.8; }
+.space-note p strong { color: #ded8ff; font-weight: 600; }
+.space-note-footnote { margin: 18px 0 0; color: #8d99b0; font-size: 10px; }
 
 .gallery-section { padding: 74px 0 77px; background: linear-gradient(180deg, #0d1222, #10172a 48%, #0d1222); border-top: 1px solid rgba(179,194,225,.08); border-bottom: 1px solid rgba(179,194,225,.08); }
 .gallery-heading { margin-bottom: 27px; }
@@ -191,6 +201,7 @@ h1, h2, h3, p { margin-top: 0; }
   .fact-intro { grid-column: 1 / -1; }
   .planet-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .planet-visual { height: 180px; }
+  .space-notes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .gallery-art { height: 150px; }
   .learn-section { gap: 35px; }
 }
@@ -226,11 +237,14 @@ h1, h2, h3, p { margin-top: 0; }
   .visual-saturn::after { width: 130px; height: 37px; }
   .planet-card-content { padding: 12px 10px 13px; }
   .planet-card h3 { font-size: 18px; }
-  .planet-card-content > p { min-height: 86px; font-size: 9px; }
+  .planet-card-content > p { min-height: 145px; font-size: 9px; }
   .planet-stat { flex-direction: column; gap: 1px; font-size: 8px; }
   .planet-stat strong { white-space: normal; }
   .planet-type { font-size: 6px; letter-spacing: .07em; }
   .gallery-section { padding-block: 58px; }
+  .space-notes { padding-block: 58px; }
+  .space-notes-grid { grid-template-columns: 1fr; gap: 10px; }
+  .space-note { padding: 16px; }
   .gallery-heading { margin-bottom: 19px; }
   .gallery-count { display: none; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
