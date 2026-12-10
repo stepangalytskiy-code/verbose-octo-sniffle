@@ -45,8 +45,8 @@ const galleryItems = document.querySelectorAll(".gallery-item");
 
 galleryItems.forEach((item) => {
   item.addEventListener("click", () => {
-    dialogPlanet.className = `dialog-planet visual-${item.dataset.planet}`;
-    dialogPlanet.setAttribute("aria-label", `Illustration of ${item.dataset.title}`);
+    dialogPlanet.src = item.dataset.image;
+    dialogPlanet.alt = `NASA image of ${item.dataset.title}`;
     dialogTitle.textContent = item.dataset.title;
     dialogCaption.textContent = item.dataset.caption;
     galleryDialog.showModal();
